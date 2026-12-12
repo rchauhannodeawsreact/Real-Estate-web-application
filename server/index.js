@@ -492,7 +492,7 @@ app.get('*', (req, res, next) => {
   res.sendFile(path.join(clientDist, 'index.html'), err => err && next(err));
 });
 
-app.listen(PORT, () => {
+app.listen(PORT, '0.0.0.0', () => {
   console.log(`🚀 Real Estate app running on http://0.0.0.0:${PORT}`);
   console.log(`📁 Data stored securely in: ${db.DATA_DIR}`);
   console.log(`📧 Admin login: admin@realestate.com / admin123`);

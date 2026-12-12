@@ -96,6 +96,20 @@ Set `JWT_SECRET` to a long random value in the Wasmer environment. The JSON
 database is stored in `server/data`; use a persistent Wasmer volume or move to
 a managed database if data must survive instance replacement.
 
+### Deploy with the Wasmer CLI
+
+From the application root:
+
+```bash
+wasmer login
+wasmer deploy
+```
+
+When prompted, choose this local project as the package and provide your Wasmer
+account and app name. Wasmer will publish the package, run the `start` script,
+and provide an HTTPS `wasmer.app` URL. Before deploying, add `JWT_SECRET` as a
+Wasmer secret/environment variable; never commit production secrets.
+
 ### Admin Login
 - **Email**: `admin@realestate.com`
 - **Password**: `admin123`
