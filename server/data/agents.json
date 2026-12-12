@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "Sarah Johnson",
+    "email": "sarah@realestate.com",
+    "phone": "+1-555-0101",
+    "avatar": "https://i.pravatar.cc/150?u=sarah",
+    "bio": "Luxury property specialist with 15 years experience."
+  },
+  {
+    "id": "2",
+    "name": "Michael Chen",
+    "email": "michael@realestate.com",
+    "phone": "+1-555-0102",
+    "avatar": "https://i.pravatar.cc/150?u=michael",
+    "bio": "Expert in urban properties and investment opportunities."
+  }
+]

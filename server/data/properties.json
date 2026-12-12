@@ -1,0 +1,130 @@
+[
+  {
+    "id": "1",
+    "title": "Modern Luxury Villa with Ocean View",
+    "description": "Stunning 5-bedroom villa with panoramic ocean views, private pool, and gourmet kitchen.",
+    "price": 2500000,
+    "type": "sale",
+    "status": "available",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 4500,
+    "location": "Malibu, CA",
+    "address": "123 Ocean Drive, Malibu, CA 90265",
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"
+    ],
+    "features": [
+      "Pool",
+      "Ocean View",
+      "Garage",
+      "Garden",
+      "Smart Home"
+    ],
+    "agentId": "1",
+    "createdAt": "2026-12-12T05:03:39.404Z",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "title": "Downtown Penthouse Apartment",
+    "description": "Elegant penthouse in the heart of the city with floor-to-ceiling windows and rooftop terrace.",
+    "price": 1800000,
+    "type": "sale",
+    "status": "available",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 2800,
+    "location": "New York, NY",
+    "address": "456 Park Avenue, New York, NY 10022",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800"
+    ],
+    "features": [
+      "Terrace",
+      "City View",
+      "Concierge",
+      "Gym",
+      "Parking"
+    ],
+    "agentId": "2",
+    "createdAt": "2026-12-12T05:03:39.405Z",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "title": "Cozy Family Home for Rent",
+    "description": "Beautiful 4-bedroom family home in a quiet suburban neighborhood.",
+    "price": 3500,
+    "type": "rent",
+    "status": "available",
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "area": 2200,
+    "location": "Austin, TX",
+    "address": "789 Maple Street, Austin, TX 78701",
+    "images": [
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"
+    ],
+    "features": [
+      "Backyard",
+      "Fireplace",
+      "Garage",
+      "Near Schools"
+    ],
+    "agentId": "1",
+    "createdAt": "2026-12-12T05:03:39.405Z",
+    "featured": false
+  },
+  {
+    "id": "4",
+    "title": "Beachfront Condo",
+    "description": "Luxurious beachfront condo with direct beach access.",
+    "price": 950000,
+    "type": "sale",
+    "status": "available",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1500,
+    "location": "Miami, FL",
+    "address": "321 Beach Blvd, Miami, FL 33139",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800"
+    ],
+    "features": [
+      "Beach Access",
+      "Balcony",
+      "Pool",
+      "Security"
+    ],
+    "agentId": "2",
+    "createdAt": "2026-12-12T05:03:39.405Z",
+    "featured": true
+  },
+  {
+    "id": "5",
+    "title": "Modern Office Space for Rent",
+    "description": "Prime commercial office space in business district.",
+    "price": 8000,
+    "type": "rent",
+    "status": "available",
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "area": 3000,
+    "location": "San Francisco, CA",
+    "address": "555 Market Street, San Francisco, CA 94105",
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800"
+    ],
+    "features": [
+      "Furnished",
+      "Meeting Rooms",
+      "Parking",
+      "High Speed Internet"
+    ],
+    "agentId": "1",
+    "createdAt": "2026-12-12T05:03:39.405Z",
+    "featured": false
+  }
+]

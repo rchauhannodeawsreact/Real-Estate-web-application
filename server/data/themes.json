@@ -1,0 +1,147 @@
+[
+  {
+    "id": "theme-modern",
+    "name": "Modern Minimal",
+    "description": "Clean, modern design with neutral tones",
+    "isActive": true,
+    "colors": {
+      "primary": "#0f172a",
+      "secondary": "#3b82f6",
+      "accent": "#06b6d4",
+      "background": "#ffffff",
+      "surface": "#f8fafc",
+      "text": "#0f172a",
+      "textSecondary": "#64748b",
+      "success": "#10b981",
+      "warning": "#f59e0b",
+      "error": "#ef4444",
+      "border": "#e2e8f0"
+    },
+    "fonts": {
+      "heading": "Inter, system-ui, sans-serif",
+      "body": "Inter, system-ui, sans-serif"
+    },
+    "layout": {
+      "borderRadius": "8px",
+      "headerStyle": "solid",
+      "cardStyle": "elevated",
+      "buttonStyle": "rounded"
+    }
+  },
+  {
+    "id": "theme-luxury",
+    "name": "Luxury Gold",
+    "description": "Elegant dark theme with gold accents",
+    "isActive": false,
+    "colors": {
+      "primary": "#1a1a1a",
+      "secondary": "#c9a227",
+      "accent": "#d4af37",
+      "background": "#0d0d0d",
+      "surface": "#1a1a1a",
+      "text": "#f5f5f5",
+      "textSecondary": "#a3a3a3",
+      "success": "#22c55e",
+      "warning": "#eab308",
+      "error": "#f87171",
+      "border": "#333333"
+    },
+    "fonts": {
+      "heading": "Playfair Display, Georgia, serif",
+      "body": "Lato, system-ui, sans-serif"
+    },
+    "layout": {
+      "borderRadius": "4px",
+      "headerStyle": "transparent",
+      "cardStyle": "bordered",
+      "buttonStyle": "sharp"
+    }
+  },
+  {
+    "id": "theme-nature",
+    "name": "Nature Green",
+    "description": "Fresh eco-friendly green tones",
+    "isActive": false,
+    "colors": {
+      "primary": "#14532d",
+      "secondary": "#16a34a",
+      "accent": "#84cc16",
+      "background": "#f0fdf4",
+      "surface": "#ffffff",
+      "text": "#14532d",
+      "textSecondary": "#4d7c0f",
+      "success": "#22c55e",
+      "warning": "#eab308",
+      "error": "#dc2626",
+      "border": "#bbf7d0"
+    },
+    "fonts": {
+      "heading": "Montserrat, system-ui, sans-serif",
+      "body": "Open Sans, system-ui, sans-serif"
+    },
+    "layout": {
+      "borderRadius": "16px",
+      "headerStyle": "solid",
+      "cardStyle": "soft",
+      "buttonStyle": "pill"
+    }
+  },
+  {
+    "id": "theme-ocean",
+    "name": "Ocean Blue",
+    "description": "Calming coastal blue palette",
+    "isActive": false,
+    "colors": {
+      "primary": "#0c4a6e",
+      "secondary": "#0284c7",
+      "accent": "#38bdf8",
+      "background": "#f0f9ff",
+      "surface": "#ffffff",
+      "text": "#0c4a6e",
+      "textSecondary": "#0369a1",
+      "success": "#0d9488",
+      "warning": "#f59e0b",
+      "error": "#e11d48",
+      "border": "#bae6fd"
+    },
+    "fonts": {
+      "heading": "Poppins, system-ui, sans-serif",
+      "body": "Roboto, system-ui, sans-serif"
+    },
+    "layout": {
+      "borderRadius": "12px",
+      "headerStyle": "gradient",
+      "cardStyle": "elevated",
+      "buttonStyle": "rounded"
+    }
+  },
+  {
+    "id": "theme-classic",
+    "name": "Classic Elegance",
+    "description": "Timeless warm traditional design",
+    "isActive": false,
+    "colors": {
+      "primary": "#3f2e1e",
+      "secondary": "#8b5a2b",
+      "accent": "#c4a35a",
+      "background": "#faf6f1",
+      "surface": "#ffffff",
+      "text": "#3f2e1e",
+      "textSecondary": "#6b5344",
+      "success": "#4a7c59",
+      "warning": "#c17f2a",
+      "error": "#a0522d",
+      "border": "#e8d5c4"
+    },
+    "fonts": {
+      "heading": "Cormorant Garamond, Georgia, serif",
+      "body": "Source Sans Pro, system-ui, sans-serif"
+    },
+    "layout": {
+      "borderRadius": "6px",
+      "headerStyle": "solid",
+      "cardStyle": "classic",
+      "buttonStyle": "classic"
+    }
+  }
+]

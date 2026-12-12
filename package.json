@@ -1,0 +1,24 @@
+{
+  "name": "real-estate-app",
+  "version": "1.0.0",
+  "description": "Full-stack Real Estate website with React, Node.js and Admin Panel with Theme Management",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client && npm install --prefix admin",
+    "server": "npm start --prefix server",
+    "client": "npm run dev --prefix client",
+    "admin": "npm run dev --prefix admin",
+    "dev": "npx concurrently -n server,client,admin -c blue,green,magenta \"npm run server\" \"npm run client\" \"npm run admin\"",
+    "start": "npm run server"
+  },
+  "keywords": [
+    "real-estate",
+    "react",
+    "nodejs",
+    "admin",
+    "themes"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

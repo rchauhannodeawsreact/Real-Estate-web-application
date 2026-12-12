@@ -1,2 +1,132 @@
-# Real-Estate-web-application
-Real estate web application
+# EstateHub - Real Estate Website with Admin Panel
+
+A full-stack real estate platform built with **React** (frontend), **Node.js/Express** (backend), featuring a powerful **Admin Panel** with **multiple theme templates** manageable via the backend.
+
+## Features
+
+### Public Website (Client)
+- Beautiful property listings with search & filters
+- Property detail pages with image gallery & inquiry form
+- Agents directory
+- Contact & About pages
+- **Dynamic theming** — colors, fonts, and layout update live from backend
+
+### Admin Panel
+- Secure JWT authentication
+- Dashboard with stats
+- Full CRUD for Properties
+- Full CRUD for Agents
+- **Theme Manager**: 5 pre-built themes + create/edit custom themes
+  - Activate any theme site-wide
+  - Customize colors, fonts, border radius, header/card/button styles
+  - Changes reflect on the public site automatically
+- Site settings management (name, hero text, contact info, etc.)
+
+### Storage
+- **Secure JSON file storage** (no external database needed)
+- Data files stored in `server/data/` (never publicly accessible)
+- Atomic writes to prevent corruption
+- Automatic seeding on first run
+
+### Pre-built Themes
+1. **Modern Minimal** — Clean neutrals, Inter font
+2. **Luxury Gold** — Dark elegant with gold accents
+3. **Nature Green** — Eco-friendly green tones
+4. **Ocean Blue** — Coastal blue palette
+5. **Classic Elegance** — Warm traditional design
+
+## Tech Stack
+- **Frontend**: React 18 + Vite + React Router + Axios + Lucide Icons
+- **Backend**: Node.js + Express
+- **Auth**: JWT + bcryptjs
+- **Database**: Secure JSON files (`server/data/`)
+
+## Quick Start
+
+### Option A — Run everything from root (recommended)
+
+```bash
+# Install all dependencies
+npm run install:all
+
+# Start server + client + admin together
+npm run dev
+```
+
+Or start them individually:
+
+```bash
+npm run server   # → http://localhost:5000
+npm run client   # → http://localhost:3000
+npm run admin    # → http://localhost:3001
+```
+
+### Option B — Run each part separately
+
+```bash
+# Backend
+cd server && npm install && npm start
+
+# Public website (new terminal)
+cd client && npm install && npm run dev
+
+# Admin panel (new terminal)
+cd admin && npm install && npm run dev
+```
+
+### Admin Login
+- **Email**: `admin@realestate.com`
+- **Password**: `admin123`
+
+## Project Structure
+```
+real-estate-app/
+├── server/
+│   ├── data/                 ← JSON database files (private)
+│   │   ├── properties.json
+│   │   ├── agents.json
+│   │   ├── themes.json
+│   │   ├── users.json
+│   │   ├── settings.json
+│   │   └── inquiries.json
+│   ├── db.js                 ← Secure JSON file helper
+│   ├── index.js
+│   └── package.json
+├── client/                   ← Public React website
+├── admin/                    ← Admin React panel
+└── README.md
+```
+
+## Security Notes (JSON Storage)
+- Data folder is **never** served as static files
+- File permissions restricted (owner read/write only)
+- Atomic writes (temp file → rename) to reduce corruption risk
+- All write operations protected by JWT + admin role
+- Path traversal protection in the db helper
+
+## Theme System
+1. Themes stored in `data/themes.json`
+2. Admin can activate, create, edit, or delete themes
+3. Public website fetches the active theme on load and every 30 seconds
+4. CSS variables applied dynamically — no page reload needed
+
+## API Documentation
+
+Full API reference is available in **[API.md](./API.md)**.
+
+## API Endpoints (Quick Reference)
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | /api/auth/login | Admin login |
+| GET | /api/properties | List/filter properties |
+| POST/PUT/DELETE | /api/properties | CRUD (admin) |
+| GET | /api/themes | All themes |
+| GET | /api/themes/active | Active theme |
+| POST | /api/themes/:id/activate | Activate theme |
+| PUT | /api/settings | Update site settings |
+
+## Production Tips
+- Keep `server/data/` outside any public/static directory
+- Set a strong `JWT_SECRET` environment variable
+- Regularly backup the `data/` folder
+- For higher traffic, consider migrating to SQLite or MongoDB Atlas later
