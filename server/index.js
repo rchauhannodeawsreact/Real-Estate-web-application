@@ -471,8 +471,29 @@ app.get('/api/health', (req, res) => {
   });
 });
 
+// ==================== PRODUCTION WEB APP ====================
+// Vite builds are served by the same process as the API so the app can run
+// on platforms that expose one HTTP port (including Wasmer deployments).
+const clientDist = path.join(__dirname, '..', 'client', 'dist');
+const adminDist = path.join(__dirname, '..', 'admin', 'dist');
+
+app.use('/admin', express.static(adminDist));
+app.use(express.static(clientDist));
+
+// BrowserRouter needs the application shell for deep links. Never return an
+// HTML shell for an unknown API URL.
+app.get('/admin/*', (req, res, next) => {
+  if (req.path.startsWith('/api/')) return next();
+  res.sendFile(path.join(adminDist, 'index.html'), err => err && next(err));
+});
+
+app.get('*', (req, res, next) => {
+  if (req.path.startsWith('/api/')) return res.status(404).json({ error: 'API route not found' });
+  res.sendFile(path.join(clientDist, 'index.html'), err => err && next(err));
+});
+
 app.listen(PORT, () => {
-  console.log(`🚀 Real Estate API running on http://localhost:${PORT}`);
+  console.log(`🚀 Real Estate app running on http://0.0.0.0:${PORT}`);
   console.log(`📁 Data stored securely in: ${db.DATA_DIR}`);
   console.log(`📧 Admin login: admin@realestate.com / admin123`);
 });

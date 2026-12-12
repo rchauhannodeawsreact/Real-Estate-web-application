@@ -74,6 +74,28 @@ cd client && npm install && npm run dev
 cd admin && npm install && npm run dev
 ```
 
+## Production / Wasmer deployment
+
+The production app runs as one Node process. The server serves the public site
+from `/`, the admin panel from `/admin`, and the API from `/api`.
+
+```bash
+npm install
+npm run build
+npm start
+```
+
+Configure the Wasmer service with:
+
+- **Build command:** `npm install && npm run build`
+- **Start command:** `npm start`
+- **Port:** `$PORT` (the server binds to `0.0.0.0` and defaults to `5000`)
+- **Admin URL:** `/admin`
+
+Set `JWT_SECRET` to a long random value in the Wasmer environment. The JSON
+database is stored in `server/data`; use a persistent Wasmer volume or move to
+a managed database if data must survive instance replacement.
+
 ### Admin Login
 - **Email**: `admin@realestate.com`
 - **Password**: `admin123`
