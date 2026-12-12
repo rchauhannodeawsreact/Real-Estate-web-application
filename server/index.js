@@ -246,7 +246,8 @@ const saveSettings = () => db.write('settings', siteSettings);
 
 // ==================== AUTH MIDDLEWARE ====================
 const authMiddleware = (req, res, next) => {
-  const token = req.headers.authorization?.split(' ')[1];
+  const authorization = req.headers.authorization || '';
+  const token = authorization.split(' ')[1];
   if (!token) return res.status(401).json({ error: 'No token provided' });
   try {
     const decoded = jwt.verify(token, JWT_SECRET);
@@ -258,7 +259,7 @@ const authMiddleware = (req, res, next) => {
 };
 
 const adminMiddleware = (req, res, next) => {
-  if (req.user?.role !== 'admin') return res.status(403).json({ error: 'Admin access required' });
+  if (!req.user || req.user.role !== 'admin') return res.status(403).json({ error: 'Admin access required' });
   next();
 };
 
@@ -419,7 +420,7 @@ app.post('/api/themes/:id/activate', authMiddleware, adminMiddleware, (req, res)
 app.delete('/api/themes/:id', authMiddleware, adminMiddleware, (req, res) => {
   if (themes.length <= 1) return res.status(400).json({ error: 'Cannot delete the last theme' });
   const theme = themes.find(t => t.id === req.params.id);
-  if (theme?.isActive) return res.status(400).json({ error: 'Cannot delete active theme. Activate another first.' });
+  if (theme && theme.isActive) return res.status(400).json({ error: 'Cannot delete active theme. Activate another first.' });
   themes = themes.filter(t => t.id !== req.params.id);
   saveThemes();
   res.json({ message: 'Theme deleted' });
@@ -443,7 +444,7 @@ app.get('/api/dashboard/stats', authMiddleware, adminMiddleware, (req, res) => {
     featured: properties.filter(p => p.featured).length,
     totalAgents: agents.length,
     totalThemes: themes.length,
-    activeTheme: themes.find(t => t.isActive)?.name || 'None'
+    activeTheme: (themes.find(t => t.isActive) || {}).name || 'None'
   });
 });
 
