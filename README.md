@@ -49,16 +49,23 @@ A full-stack real estate platform built with **React** (frontend), **Node.js/Exp
 # Install all dependencies
 npm run install:all
 
-# Start server + client + admin together
+# Start the server, public client, and admin panel on one origin
 npm run dev
+
+# Public site: http://localhost:5000/
+# Admin panel: http://localhost:5000/admin
+# API:         http://localhost:5000/api/health
 ```
 
-Or start them individually:
+The default command builds both React applications and starts the single
+Express process that serves them. API requests use the `/api` route, so the
+browser does not need a second origin or a CORS configuration in local use.
+
+For frontend-only development with Vite HMR, start the applications on their
+separate development ports instead:
 
 ```bash
-npm run server   # → http://localhost:5000
-npm run client   # → http://localhost:3000
-npm run admin    # → http://localhost:3001
+npm run dev:separate   # server: 5000, client: 3000, admin: 3001
 ```
 
 ### Option B — Run each part separately

@@ -10,7 +10,8 @@
     "server": "npm start --prefix server",
     "client": "npm run dev --prefix client",
     "admin": "npm run dev --prefix admin",
-    "dev": "npx concurrently -n server,client,admin -c blue,green,magenta \"npm run server\" \"npm run client\" \"npm run admin\"",
+    "fullapp": "npm run build && npm run server",
+    "dev:separate": "npx concurrently -n server,client,admin -c blue,green,magenta \"npm run server\" \"npm run client\" \"npm run admin\"",
     "start": "npm run server",
     "postinstall": "npm run install:all"
   },
