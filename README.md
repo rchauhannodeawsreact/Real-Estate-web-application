@@ -83,39 +83,28 @@ cd admin && npm install && npm run dev
 
 ## Production / Wasmer deployment
 
-The production app runs as one Node process. The server serves the public site
-from `/`, the admin panel from `/admin`, and the API from `/api`.
-
-```bash
-npm install
-npm run build
-npm start
-```
-
-Configure the Wasmer service with:
-
-- **Build command:** `npm install && npm run build`
-- **Start command:** `npm start`
-- **Port:** `$PORT` (the server binds to `0.0.0.0` and defaults to `5000`)
-- **Admin URL:** `/admin`
-
-Set `JWT_SECRET` to a long random value in the Wasmer environment. The JSON
-database is stored in `server/data`; use a persistent Wasmer volume or move to
-a managed database if data must survive instance replacement.
-
-### Deploy with the Wasmer CLI
-
-From the application root:
+The production app runs as one Node process. The root `start` script builds both
+Vite applications before starting Express, so the deployment does not depend on
+a separate platform-specific build step. Express serves the public site from
+`/`, the admin panel from `/admin`, and the API from `/api`.
 
 ```bash
 wasmer login
 wasmer deploy
 ```
 
-When prompted, choose this local project as the package and provide your Wasmer
-account and app name. Wasmer will publish the package, run the `start` script,
-and provide an HTTPS `wasmer.app` URL. Before deploying, add `JWT_SECRET` as a
-Wasmer secret/environment variable; never commit production secrets.
+Run `wasmer deploy` from this directory (the directory containing the root
+`package.json`). When prompted, select the Node.js application flow and deploy
+the local project. Wasmer's Node.js provider uses the package `start` script;
+the `prestart` lifecycle script runs `npm run build` first.
+
+The server listens on `0.0.0.0` and uses the `PORT` supplied by Wasmer (with
+`5000` as a local default). Set `JWT_SECRET` as a Wasmer secret before using
+the admin panel. Do not rely on the example admin credentials in production.
+
+Wasmer Edge instances are ephemeral. The app's JSON files under `server/data`
+can reset when an instance is replaced, so use a persistent external database
+before relying on it for production data.
 
 ### Admin Login
 - **Email**: `admin@realestate.com`
