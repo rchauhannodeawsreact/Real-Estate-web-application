@@ -1,4 +1,4 @@
 kind: wasmer.io/App.v0
-name: Real-Estate-web-application
+name: real-estate-web-application
 owner: rchauhannodeawsreact
 package: .

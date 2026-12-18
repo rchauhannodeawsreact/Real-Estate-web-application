@@ -66,6 +66,10 @@ separate development ports instead:
 
 ```bash
 npm run dev:separate   # server: 5000, client: 3000, admin: 3001
+
+# Stop processes running on the default ports (5000, 3000, 3001) or specific ports
+npm stop
+npm stop -- 5000
 ```
 
 ### Option B — Run each part separately
