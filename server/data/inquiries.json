@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "1734498101001",
+    "name": "Rohan Malhotra",
+    "email": "rohan.malhotra@example.com",
+    "phone": "+91-98110-55231",
+    "message": "Interested in scheduling a private tour of the Heritage Courtyard Residence in C-Scheme this weekend.",
+    "propertyId": "6",
+    "propertyTitle": "Heritage Courtyard Residence",
+    "createdAt": "2026-12-16T09:15:00.000Z"
+  },
+  {
+    "id": "1734498101002",
+    "name": "Claire Bennett",
+    "email": "claire.b@example.com",
+    "phone": "+1-415-555-0193",
+    "message": "Could you share HOA fees and floor plans for the Downtown Penthouse Apartment?",
+    "propertyId": "2",
+    "propertyTitle": "Downtown Penthouse Apartment",
+    "createdAt": "2026-12-16T14:40:00.000Z"
+  },
+  {
+    "id": "1734498101003",
+    "name": "Ananya Khandelwal",
+    "email": "ananya.k@example.com",
+    "phone": "+91-98292-33108",
+    "message": "Looking for 3 BHK options in Vaishali Nagar under immediate possession. Please call back after 4 PM.",
+    "propertyId": "7",
+    "propertyTitle": "Vaishali Greens Executive Apartment",
+    "createdAt": "2026-12-17T11:20:00.000Z"
+  },
+  {
+    "id": "1734498101004",
+    "name": "David Kim",
+    "email": "david.kim@example.com",
+    "phone": "+1-206-555-0172",
+    "message": "We are relocating to Seattle in January and would love a virtual walkthrough of the Lakeview Craftsman Estate.",
+    "propertyId": "8",
+    "propertyTitle": "Lakeview Craftsman Estate",
+    "createdAt": "2026-12-17T18:05:00.000Z"
+  }
+]

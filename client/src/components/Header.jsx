@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { useTheme } from '../context/ThemeContext'
-import { Menu, X, Home, Building2, Users, Phone, Info } from 'lucide-react'
+import { Menu, X, Home, Building2, Users, Phone, Info, Handshake } from 'lucide-react'
 
 export default function Header() {
   const { settings, theme } = useTheme()
@@ -10,6 +10,7 @@ export default function Header() {
   const navLinks = [
     { to: '/', label: 'Home', icon: Home },
     { to: '/properties', label: 'Properties', icon: Building2 },
+    { to: '/listing-partners', label: 'Listing Partners', icon: Handshake },
     { to: '/agents', label: 'Agents', icon: Users },
     { to: '/about', label: 'About', icon: Info },
     { to: '/contact', label: 'Contact', icon: Phone },

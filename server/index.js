@@ -4,6 +4,7 @@ const path = require('path');
 const jwt = require('jsonwebtoken');
 const bcrypt = require('bcryptjs');
 const db = require('./db');
+const partnersService = require('./partnersService');
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -460,6 +461,55 @@ app.post('/api/inquiries', (req, res) => {
   db.write('inquiries', inquiries);
   console.log('New inquiry saved');
   res.status(201).json({ message: 'Inquiry received. We will contact you soon.' });
+});
+
+// ==================== LISTING PARTNERS & JAIPUR AGGREGATOR ROUTES ====================
+app.get('/api/partners', async (req, res) => {
+  try {
+    const partners = partnersService.getPartners();
+    const { properties, meta } = await partnersService.getAggregatedJaipurProperties();
+    const enrichedPartners = partners.map(partner => {
+      const partnerProps = properties.filter(p => p.partnerId === partner.id);
+      return {
+        ...partner,
+        jaipurListingCount: partnerProps.length
+      };
+    });
+    res.json({ partners: enrichedPartners, meta });
+  } catch (err) {
+    res.status(500).json({ error: err.message || 'Failed to load listing partners' });
+  }
+});
+
+app.get('/api/partners/properties', async (req, res) => {
+  try {
+    const result = await partnersService.getAggregatedJaipurProperties(req.query);
+    res.json(result);
+  } catch (err) {
+    res.status(500).json({ error: err.message || 'Failed to fetch Jaipur aggregator properties' });
+  }
+});
+
+app.post('/api/partners/test-free-api', async (req, res) => {
+  try {
+    const results = await partnersService.testFreeApis();
+    res.json({ results, testedAt: new Date().toISOString() });
+  } catch (err) {
+    res.status(500).json({ error: err.message || 'Free API check failed' });
+  }
+});
+
+app.get('/api/partners/recommendations', (req, res) => {
+  res.json(partnersService.getRecommendations());
+});
+
+app.post('/api/partners/recommendations', async (req, res) => {
+  try {
+    const record = await partnersService.createRecommendation(req.body);
+    res.status(201).json(record);
+  } catch (err) {
+    res.status(err.statusCode || 500).json({ error: err.message || 'Failed to save recommendation' });
+  }
 });
 
 // Health check

@@ -28,6 +28,7 @@ export default function Footer() {
             <h4 style={{ marginBottom: '1rem', fontSize: '1rem' }}>Quick Links</h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', opacity: 0.85, fontSize: '0.9rem' }}>
               <Link to="/properties">Properties</Link>
+              <Link to="/listing-partners">Listing Partners (Jaipur)</Link>
               <Link to="/agents">Our Agents</Link>
               <Link to="/about">About Us</Link>
               <Link to="/contact">Contact</Link>

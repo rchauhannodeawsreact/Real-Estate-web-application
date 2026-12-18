@@ -6,6 +6,7 @@ import Home from './pages/Home'
 import Properties from './pages/Properties'
 import PropertyDetail from './pages/PropertyDetail'
 import Agents from './pages/Agents'
+import ListingPartners from './pages/ListingPartners'
 import Contact from './pages/Contact'
 import About from './pages/About'
 
@@ -29,6 +30,7 @@ export default function App() {
           <Route path="/properties" element={<Properties />} />
           <Route path="/properties/:id" element={<PropertyDetail />} />
           <Route path="/agents" element={<Agents />} />
+          <Route path="/listing-partners" element={<ListingPartners />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/about" element={<About />} />
         </Routes>

@@ -1,0 +1,550 @@
+[
+  {
+    "id": "jpr-101",
+    "partnerId": "housing-jaipur",
+    "title": "Skyline Residency 3 BHK Luxury Flat",
+    "description": "RERA-registered 3 BHK apartment near Gandhi Path with clubhouse, rooftop pool, and landscaped podium garden.",
+    "price": 8500000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Apartment",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 1850,
+    "locality": "Vaishali Nagar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Vaishali Nagar, Jaipur",
+    "address": "Gandhi Path West, Vaishali Nagar, Jaipur, RJ 302021",
+    "coordinates": {
+      "lat": 26.9124,
+      "lng": 75.7367
+    },
+    "reraId": "RAJ/P/2025/2914",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"
+    ],
+    "features": [
+      "JDA Approved",
+      "RERA Registered",
+      "Clubhouse",
+      "Covered Parking",
+      "24x7 Security"
+    ],
+    "createdAt": "2026-12-15T10:00:00.000Z"
+  },
+  {
+    "id": "jpr-102",
+    "partnerId": "squareyards-jaipur",
+    "title": "Maharaja Heritage 4 BHK Duplex Villa",
+    "description": "Designer duplex villa in Central Jaipur featuring Italian marble flooring, private courtyard, and solar power backup.",
+    "price": 24500000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Villa",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 3400,
+    "locality": "C-Scheme",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "C-Scheme, Jaipur",
+    "address": "Bhagwan Das Road, C-Scheme, Jaipur, RJ 302001",
+    "coordinates": {
+      "lat": 26.9068,
+      "lng": 75.8024
+    },
+    "reraId": "RAJ/P/2025/1842",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800"
+    ],
+    "features": [
+      "JDA Approved",
+      "Private Lawn",
+      "Modular Kitchen",
+      "Home Automation",
+      "Servant Quarter"
+    ],
+    "createdAt": "2026-12-16T09:30:00.000Z"
+  },
+  {
+    "id": "jpr-103",
+    "partnerId": "99acres-jaipur",
+    "title": "Pink City Heights 3 BHK Park Facing",
+    "description": "Spacious corner 3 BHK flat near World Trade Park and Jawahar Circle with double balconies and modern amenities.",
+    "price": 7200000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Apartment",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1620,
+    "locality": "Malviya Nagar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Malviya Nagar, Jaipur",
+    "address": "Near Gaurav Tower, Malviya Nagar, Jaipur, RJ 302017",
+    "coordinates": {
+      "lat": 26.8549,
+      "lng": 75.8243
+    },
+    "reraId": "RAJ/P/2024/3105",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800"
+    ],
+    "features": [
+      "JDA Approved",
+      "Near WTP",
+      "Gym",
+      "Power Backup",
+      "Lift"
+    ],
+    "createdAt": "2026-12-14T14:20:00.000Z"
+  },
+  {
+    "id": "jpr-104",
+    "partnerId": "magicbricks-jaipur",
+    "title": "Jaipur Greens JDA Approved Township Plot",
+    "description": "East-facing 200 sq. yd. residential plot inside a gated township on Ajmer Expressway with 40 ft wide sector roads.",
+    "price": 6400000,
+    "currency": "INR",
+    "type": "plot",
+    "propertyCategory": "JDA Plot",
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "area": 1800,
+    "locality": "Ajmer Road",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Ajmer Road, Jaipur",
+    "address": "Mahindra SEZ Corridor, Ajmer Road, Jaipur, RJ 302026",
+    "coordinates": {
+      "lat": 26.8632,
+      "lng": 75.6912
+    },
+    "reraId": "RAJ/P/2025/2219",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
+    ],
+    "features": [
+      "JDA Approved",
+      "East Facing",
+      "Gated Township",
+      "Underground Cabling",
+      "Park Facing"
+    ],
+    "createdAt": "2026-12-13T11:15:00.000Z"
+  },
+  {
+    "id": "jpr-105",
+    "partnerId": "nobroker-jaipur",
+    "title": "Owner-Listed 3 BHK Furnished Apartment",
+    "description": "Zero-brokerage fully furnished 3 BHK flat near Pink Square Mall with split ACs, modular kitchen, and reserved parking.",
+    "price": 26000,
+    "currency": "INR",
+    "type": "rent",
+    "propertyCategory": "Apartment",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1550,
+    "locality": "Raja Park",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Raja Park, Jaipur",
+    "address": "Gali No. 4, Panchwati Circle, Raja Park, Jaipur, RJ 302004",
+    "coordinates": {
+      "lat": 26.8981,
+      "lng": 75.8295
+    },
+    "reraId": null,
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800"
+    ],
+    "features": [
+      "Zero Brokerage",
+      "Fully Furnished",
+      "Family Preferred",
+      "Covered Parking"
+    ],
+    "createdAt": "2026-12-17T08:45:00.000Z"
+  },
+  {
+    "id": "jpr-106",
+    "partnerId": "housing-jaipur",
+    "title": "Aravalli Vista 2 BHK Smart Home",
+    "description": "Ready-to-move 2 BHK residence near Bombay Hospital and JECRC University with infinity edge pool and coworking lounge.",
+    "price": 4800000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Apartment",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1240,
+    "locality": "Jagatpura",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Jagatpura, Jaipur",
+    "address": "Mahal Road, Jagatpura, Jaipur, RJ 302017",
+    "coordinates": {
+      "lat": 26.8195,
+      "lng": 75.8621
+    },
+    "reraId": "RAJ/P/2025/2740",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"
+    ],
+    "features": [
+      "RERA Registered",
+      "Ready to Move",
+      "Coworking Lounge",
+      "Kids Play Area"
+    ],
+    "createdAt": "2026-12-16T16:10:00.000Z"
+  },
+  {
+    "id": "jpr-107",
+    "partnerId": "99acres-jaipur",
+    "title": "Metro Corridor 3 BHK Builder Floor",
+    "description": "Newly constructed independent builder floor 400m from Mansarovar Metro Station with lift and stilt parking.",
+    "price": 6800000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Apartment",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 1700,
+    "locality": "Mansarovar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Mansarovar, Jaipur",
+    "address": "New Sanganer Road, Mansarovar, Jaipur, RJ 302020",
+    "coordinates": {
+      "lat": 26.8685,
+      "lng": 75.7641
+    },
+    "reraId": "RAJ/P/2024/3511",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"
+    ],
+    "features": [
+      "Near Metro",
+      "JDA Patta",
+      "Stilt Parking",
+      "Lift"
+    ],
+    "createdAt": "2026-12-12T12:00:00.000Z"
+  },
+  {
+    "id": "jpr-108",
+    "partnerId": "magicbricks-jaipur",
+    "title": "Tonk Road Commercial & Studio Suites",
+    "description": "High-yield commercial retail & studio suites near Chokhi Dhani and Sitapura Industrial Area.",
+    "price": 5500000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Commercial",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area": 920,
+    "locality": "Tonk Road",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Tonk Road, Jaipur",
+    "address": "Sitapura Flyover, Tonk Road, Jaipur, RJ 302022",
+    "coordinates": {
+      "lat": 26.7842,
+      "lng": 75.8331
+    },
+    "reraId": "RAJ/P/2025/2018",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800"
+    ],
+    "features": [
+      "High Rental Yield",
+      "Highway Facing",
+      "RERA Approved",
+      "Visitor Parking"
+    ],
+    "createdAt": "2026-12-11T15:00:00.000Z"
+  },
+  {
+    "id": "jpr-109",
+    "partnerId": "squareyards-jaipur",
+    "title": "Bani Park Royal Courtyard Penthouse",
+    "description": "Exclusive 4 BHK sky penthouse with private terrace garden overlooking Central Park skyline.",
+    "price": 17500000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Penthouse",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 2950,
+    "locality": "Bani Park",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Bani Park, Jaipur",
+    "address": "Madho Singh Circle, Bani Park, Jaipur, RJ 302016",
+    "coordinates": {
+      "lat": 26.9296,
+      "lng": 75.7933
+    },
+    "reraId": "RAJ/P/2025/3188",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800"
+    ],
+    "features": [
+      "Private Terrace",
+      "JDA Approved",
+      "Concierge",
+      "EV Charging"
+    ],
+    "createdAt": "2026-12-17T11:30:00.000Z"
+  },
+  {
+    "id": "jpr-110",
+    "partnerId": "nobroker-jaipur",
+    "title": "2 BHK Semi-Furnished Flat near Metro",
+    "description": "Clean, airy 2 BHK apartment directly from owner with balcony, piped gas connection, and 24-hour water supply.",
+    "price": 18500,
+    "currency": "INR",
+    "type": "rent",
+    "propertyCategory": "Apartment",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1120,
+    "locality": "Mansarovar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Mansarovar, Jaipur",
+    "address": "Sector 7, Agarwal Farm, Mansarovar, Jaipur, RJ 302020",
+    "coordinates": {
+      "lat": 26.8588,
+      "lng": 75.7745
+    },
+    "reraId": null,
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800"
+    ],
+    "features": [
+      "Owner Direct",
+      "Piped Gas",
+      "Near Metro",
+      "Pet Friendly"
+    ],
+    "createdAt": "2026-12-18T06:15:00.000Z"
+  },
+  {
+    "id": "jpr-111",
+    "partnerId": "squareyards-jaipur",
+    "title": "Sirsi Road Boutique 3 BHK Villa",
+    "description": "Independent 3 BHK gated villa in fast-appreciating Sirsi Road corridor with modular interiors and rooftop sit-out.",
+    "price": 11500000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Villa",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 2150,
+    "locality": "Sirsi Road",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Sirsi Road, Jaipur",
+    "address": "Kanak Vrindavan Enclave, Sirsi Road, Jaipur, RJ 302012",
+    "coordinates": {
+      "lat": 26.9182,
+      "lng": 75.7189
+    },
+    "reraId": "RAJ/P/2025/2504",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800"
+    ],
+    "features": [
+      "Independent Villa",
+      "JDA Patta",
+      "Solar Ready",
+      "Gated Security"
+    ],
+    "createdAt": "2026-12-15T18:00:00.000Z"
+  },
+  {
+    "id": "jpr-112",
+    "partnerId": "housing-jaipur",
+    "title": "Civil Lines Sovereign 4 BHK Residence",
+    "description": "Ultra-low-density boutique residence in Civil Lines near Raj Bhawan with private elevator foyer and landscaped terrace.",
+    "price": 19500000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Apartment",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 3100,
+    "locality": "Civil Lines",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Civil Lines, Jaipur",
+    "address": "Jacob Road, Civil Lines, Jaipur, RJ 302006",
+    "coordinates": {
+      "lat": 26.9061,
+      "lng": 75.7838
+    },
+    "reraId": "RAJ/P/2025/3301",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"
+    ],
+    "features": [
+      "Private Lift Foyer",
+      "RERA Registered",
+      "VRV Air Conditioning",
+      "2 Covered Bays"
+    ],
+    "createdAt": "2026-12-18T07:00:00.000Z"
+  },
+  {
+    "id": "jpr-113",
+    "partnerId": "99acres-jaipur",
+    "title": "Pratap Nagar 2 BHK Value Home",
+    "description": "Affordable JDA-approved 2 BHK flat near RUHS Hospital and Haldighati Marg with park view and 24-hour water supply.",
+    "price": 3950000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Apartment",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1080,
+    "locality": "Pratap Nagar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Pratap Nagar, Jaipur",
+    "address": "Sector 11, Haldighati Marg, Pratap Nagar, Jaipur, RJ 302033",
+    "coordinates": {
+      "lat": 26.8034,
+      "lng": 75.8172
+    },
+    "reraId": "RAJ/P/2024/2890",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800"
+    ],
+    "features": [
+      "JDA Approved",
+      "Loanable up to 85%",
+      "Park View",
+      "Lift"
+    ],
+    "createdAt": "2026-12-17T19:15:00.000Z"
+  },
+  {
+    "id": "jpr-114",
+    "partnerId": "nobroker-jaipur",
+    "title": "Shyam Nagar Executive 3 BHK for Rent",
+    "description": "Owner-direct spacious 3 BHK apartment 250m from Shyam Nagar Metro Station with modular kitchen and split ACs.",
+    "price": 24000,
+    "currency": "INR",
+    "type": "rent",
+    "propertyCategory": "Apartment",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1480,
+    "locality": "Shyam Nagar",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Shyam Nagar, Jaipur",
+    "address": "Janpath, Shyam Nagar, Jaipur, RJ 302019",
+    "coordinates": {
+      "lat": 26.8898,
+      "lng": 75.7698
+    },
+    "reraId": null,
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800"
+    ],
+    "features": [
+      "Zero Brokerage",
+      "Near Metro",
+      "Semi-Furnished",
+      "Car Parking"
+    ],
+    "createdAt": "2026-12-18T08:10:00.000Z"
+  },
+  {
+    "id": "jpr-115",
+    "partnerId": "magicbricks-jaipur",
+    "title": "Gopalpura Bypass Showroom & Office Floor",
+    "description": "Main-road commercial floorplate ideal for coaching institutes, clinics, and corporate offices near Ridhi Sidhi Circle.",
+    "price": 12800000,
+    "currency": "INR",
+    "type": "sale",
+    "propertyCategory": "Commercial",
+    "bedrooms": 0,
+    "bathrooms": 2,
+    "area": 2100,
+    "locality": "Gopalpura Bypass",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Gopalpura Bypass, Jaipur",
+    "address": "Ridhi Sidhi Chauraha, Gopalpura Bypass, Jaipur, RJ 302018",
+    "coordinates": {
+      "lat": 26.8732,
+      "lng": 75.7864
+    },
+    "reraId": "RAJ/P/2025/2112",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800"
+    ],
+    "features": [
+      "Main Road Frontage",
+      "High Footfall",
+      "Power Backup",
+      "Basement Parking"
+    ],
+    "createdAt": "2026-12-16T17:45:00.000Z"
+  },
+  {
+    "id": "jpr-116",
+    "partnerId": "squareyards-jaipur",
+    "title": "Jagatpura Corner 250 Sq. Yd. JDA Plot",
+    "description": "Corner residential JDA patta plot in gated enclave near Akshay Patra Temple with 60 ft sector road frontage.",
+    "price": 9200000,
+    "currency": "INR",
+    "type": "plot",
+    "propertyCategory": "JDA Plot",
+    "bedrooms": 0,
+    "bathrooms": 0,
+    "area": 2250,
+    "locality": "Jagatpura",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "location": "Jagatpura, Jaipur",
+    "address": "Near Akshay Patra Temple, Mahal Road, Jagatpura, Jaipur, RJ 302017",
+    "coordinates": {
+      "lat": 26.8141,
+      "lng": 75.8685
+    },
+    "reraId": "RAJ/P/2025/3422",
+    "jdaApproved": true,
+    "images": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
+    ],
+    "features": [
+      "Corner Plot",
+      "JDA Patta",
+      "60 Ft Road",
+      "Gated Entry"
+    ],
+    "createdAt": "2026-12-18T09:00:00.000Z"
+  }
+]

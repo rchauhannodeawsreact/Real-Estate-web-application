@@ -5,7 +5,7 @@
     "email": "sarah@realestate.com",
     "phone": "+1-555-0101",
     "avatar": "https://i.pravatar.cc/150?u=sarah",
-    "bio": "Luxury property specialist with 15 years experience."
+    "bio": "Luxury property specialist with 15 years experience in waterfront estates and architectural homes."
   },
   {
     "id": "2",
@@ -13,6 +13,38 @@
     "email": "michael@realestate.com",
     "phone": "+1-555-0102",
     "avatar": "https://i.pravatar.cc/150?u=michael",
-    "bio": "Expert in urban properties and investment opportunities."
+    "bio": "Expert in urban penthouses, commercial suites, and high-yield investment opportunities."
+  },
+  {
+    "id": "3",
+    "name": "Aarav Rathore",
+    "email": "aarav.rathore@estatehub.com",
+    "phone": "+91-98290-11204",
+    "avatar": "https://i.pravatar.cc/150?u=aarav",
+    "bio": "Jaipur JDA & RERA specialist covering C-Scheme, Vaishali Nagar, and luxury heritage villas."
+  },
+  {
+    "id": "4",
+    "name": "Priya Sharma",
+    "email": "priya.sharma@estatehub.com",
+    "phone": "+91-98290-44519",
+    "avatar": "https://i.pravatar.cc/150?u=priya",
+    "bio": "Residential leasing and aggregator partner lead for Malviya Nagar, Jagatpura, and Mansarovar."
+  },
+  {
+    "id": "5",
+    "name": "Elena Rodriguez",
+    "email": "elena@realestate.com",
+    "phone": "+1-555-0148",
+    "avatar": "https://i.pravatar.cc/150?u=elena",
+    "bio": "Dedicated relocation advisor helping families find suburban homes near top school districts."
+  },
+  {
+    "id": "6",
+    "name": "Vikram Singhania",
+    "email": "vikram@estatehub.com",
+    "phone": "+91-98281-77310",
+    "avatar": "https://i.pravatar.cc/150?u=vikram",
+    "bio": "Commercial real estate and plotted township strategist across Ajmer Road and Tonk Road."
   }
 ]

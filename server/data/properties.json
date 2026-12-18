@@ -15,13 +15,7 @@
       "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800",
       "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800"
     ],
-    "features": [
-      "Pool",
-      "Ocean View",
-      "Garage",
-      "Garden",
-      "Smart Home"
-    ],
+    "features": ["Pool", "Ocean View", "Garage", "Garden", "Smart Home"],
     "agentId": "1",
     "createdAt": "2026-12-12T05:03:39.404Z",
     "featured": true
@@ -39,15 +33,10 @@
     "location": "New York, NY",
     "address": "456 Park Avenue, New York, NY 10022",
     "images": [
-      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800"
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800"
     ],
-    "features": [
-      "Terrace",
-      "City View",
-      "Concierge",
-      "Gym",
-      "Parking"
-    ],
+    "features": ["Terrace", "City View", "Concierge", "Gym", "Parking"],
     "agentId": "2",
     "createdAt": "2026-12-12T05:03:39.405Z",
     "featured": true
@@ -55,7 +44,7 @@
   {
     "id": "3",
     "title": "Cozy Family Home for Rent",
-    "description": "Beautiful 4-bedroom family home in a quiet suburban neighborhood.",
+    "description": "Beautiful 4-bedroom family home in a quiet suburban neighborhood. Close to schools and parks.",
     "price": 3500,
     "type": "rent",
     "status": "available",
@@ -65,22 +54,18 @@
     "location": "Austin, TX",
     "address": "789 Maple Street, Austin, TX 78701",
     "images": [
-      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800",
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800"
     ],
-    "features": [
-      "Backyard",
-      "Fireplace",
-      "Garage",
-      "Near Schools"
-    ],
-    "agentId": "1",
+    "features": ["Backyard", "Fireplace", "Garage", "Near Schools"],
+    "agentId": "5",
     "createdAt": "2026-12-12T05:03:39.405Z",
     "featured": false
   },
   {
     "id": "4",
     "title": "Beachfront Condo",
-    "description": "Luxurious beachfront condo with direct beach access.",
+    "description": "Luxurious beachfront condo with direct beach access and stunning sunrise views.",
     "price": 950000,
     "type": "sale",
     "status": "available",
@@ -92,12 +77,7 @@
     "images": [
       "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800"
     ],
-    "features": [
-      "Beach Access",
-      "Balcony",
-      "Pool",
-      "Security"
-    ],
+    "features": ["Beach Access", "Balcony", "Pool", "Security"],
     "agentId": "2",
     "createdAt": "2026-12-12T05:03:39.405Z",
     "featured": true
@@ -105,7 +85,7 @@
   {
     "id": "5",
     "title": "Modern Office Space for Rent",
-    "description": "Prime commercial office space in business district.",
+    "description": "Prime commercial office space in business district. Fully furnished and ready to move in.",
     "price": 8000,
     "type": "rent",
     "status": "available",
@@ -117,14 +97,152 @@
     "images": [
       "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800"
     ],
-    "features": [
-      "Furnished",
-      "Meeting Rooms",
-      "Parking",
-      "High Speed Internet"
-    ],
+    "features": ["Furnished", "Meeting Rooms", "Parking", "High Speed Internet"],
     "agentId": "1",
     "createdAt": "2026-12-12T05:03:39.405Z",
+    "featured": false
+  },
+  {
+    "id": "6",
+    "title": "Heritage Courtyard Residence",
+    "description": "Architectural 4-bedroom home blending sandstone accents, landscaped gardens, and modern smart-home automation.",
+    "price": 420000,
+    "type": "sale",
+    "status": "available",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 3250,
+    "location": "Jaipur, RJ",
+    "address": "42 Prithviraj Road, C-Scheme, Jaipur 302001",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"
+    ],
+    "features": ["Courtyard", "Solar Power", "Covered Parking", "Modular Kitchen", "24x7 Security"],
+    "agentId": "3",
+    "createdAt": "2026-12-14T09:15:00.000Z",
+    "featured": true
+  },
+  {
+    "id": "7",
+    "title": "Vaishali Greens Executive Apartment",
+    "description": "Bright 3-bedroom residence in gated community featuring clubhouse access, infinity pool, and children's play park.",
+    "price": 145000,
+    "type": "sale",
+    "status": "available",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 1890,
+    "location": "Jaipur, RJ",
+    "address": "Gandhi Path, Vaishali Nagar, Jaipur 302021",
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800",
+      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800"
+    ],
+    "features": ["Clubhouse", "Swimming Pool", "Gym", "Gated Security", "Balcony"],
+    "agentId": "4",
+    "createdAt": "2026-12-15T11:30:00.000Z",
+    "featured": false
+  },
+  {
+    "id": "8",
+    "title": "Lakeview Craftsman Estate",
+    "description": "Warm timber-and-stone 4-bedroom home overlooking serene lakefront trails with private dock and chef's kitchen.",
+    "price": 1350000,
+    "type": "sale",
+    "status": "available",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area": 3600,
+    "location": "Seattle, WA",
+    "address": "910 Lakeside Ave, Seattle, WA 98109",
+    "images": [
+      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800"
+    ],
+    "features": ["Lake View", "Private Dock", "Fireplace", "Wine Cellar", "2-Car Garage"],
+    "agentId": "5",
+    "createdAt": "2026-12-15T16:40:00.000Z",
+    "featured": true
+  },
+  {
+    "id": "9",
+    "title": "Skyline Loft for Lease",
+    "description": "Industrial-chic 2-bedroom loft with exposed brick, 14-foot ceilings, and panoramic skyline balcony.",
+    "price": 4200,
+    "type": "rent",
+    "status": "available",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area": 1480,
+    "location": "Chicago, IL",
+    "address": "220 West Loop Blvd, Chicago, IL 60607",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800"
+    ],
+    "features": ["High Ceilings", "Rooftop Deck", "In-Unit Laundry", "Pet Friendly"],
+    "agentId": "2",
+    "createdAt": "2026-12-16T08:00:00.000Z",
+    "featured": false
+  },
+  {
+    "id": "10",
+    "title": "Tech Park Coworking & Retail Hub",
+    "description": "Plug-and-play commercial floorplate ideal for SaaS teams, studios, or boutique retail showrooms.",
+    "price": 5200,
+    "type": "rent",
+    "status": "available",
+    "bedrooms": 0,
+    "bathrooms": 4,
+    "area": 4100,
+    "location": "Jaipur, RJ",
+    "address": "Malviya Nagar Industrial Area, Jaipur 302017",
+    "images": [
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800"
+    ],
+    "features": ["Conference Suites", "Fiber Internet", "Power Backup", "Basement Parking"],
+    "agentId": "6",
+    "createdAt": "2026-12-16T13:20:00.000Z",
+    "featured": false
+  },
+  {
+    "id": "11",
+    "title": "Hillside Contemporary Villa",
+    "description": "Minimalist glass-and-concrete 4-bedroom sanctuary with infinity lap pool and sunset terrace.",
+    "price": 2150000,
+    "type": "sale",
+    "status": "available",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 4100,
+    "location": "Los Angeles, CA",
+    "address": "1840 Sunset Crest Dr, Los Angeles, CA 90069",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800",
+      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800"
+    ],
+    "features": ["Infinity Pool", "City Lights View", "Home Theater", "EV Charger"],
+    "agentId": "1",
+    "createdAt": "2026-12-17T10:00:00.000Z",
+    "featured": true
+  },
+  {
+    "id": "12",
+    "title": "Sunlit Garden Townhouse",
+    "description": "Turnkey 3-bedroom townhouse with private patio garden, updated quartz kitchen, and nearby transit access.",
+    "price": 2950,
+    "type": "rent",
+    "status": "available",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area": 1750,
+    "location": "Denver, CO",
+    "address": "742 Cherry Creek Ln, Denver, CO 80206",
+    "images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800"
+    ],
+    "features": ["Private Patio", "Hardwood Floors", "Garage", "Near Parks"],
+    "agentId": "5",
+    "createdAt": "2026-12-17T15:45:00.000Z",
     "featured": false
   }
 ]

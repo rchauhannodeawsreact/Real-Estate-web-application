@@ -180,6 +180,10 @@ input, select, textarea {
   to { transform: rotate(360deg); }
 }
 
+.spin-icon {
+  animation: spin 1s linear infinite;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .container { padding: 0 1rem; }
