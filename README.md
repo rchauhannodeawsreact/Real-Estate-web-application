@@ -85,6 +85,29 @@ cd client && npm install && npm run dev
 cd admin && npm install && npm run dev
 ```
 
+## Docker Deployment
+
+Build and run the production container with Docker Compose (persists JSON data and uploads in named volumes):
+
+```bash
+JWT_SECRET="replace-with-a-strong-secret" docker compose up --build -d
+```
+
+Or build and run directly with Docker:
+
+```bash
+docker build -t estatehub .
+docker run -d -p 5000:5000 \
+  -e JWT_SECRET="replace-with-a-strong-secret" \
+  -v estatehub_data:/app/server/data \
+  -v estatehub_uploads:/app/server/uploads \
+  --name estatehub-app estatehub
+```
+
+## Progressive Web App (PWA)
+
+Both the public website (`/`) and admin portal (`/admin/`) include Web App Manifests, app icons (`192x192`, `512x512`, `maskable`, and `apple-touch-icon`), build-time precached Service Workers (`sw.js`), and offline fallback support. Service workers register automatically in production builds (`npm run build && npm start`).
+
 ## Production / Wasmer deployment
 
 The production app runs as one Node process. The root `start` script builds both

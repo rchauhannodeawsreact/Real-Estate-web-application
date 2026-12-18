@@ -2,6 +2,7 @@ import { Routes, Route } from 'react-router-dom'
 import { useTheme } from './context/ThemeContext'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import PwaControls from './components/PwaControls'
 import Home from './pages/Home'
 import Properties from './pages/Properties'
 import PropertyDetail from './pages/PropertyDetail'
@@ -23,6 +24,7 @@ export default function App() {
 
   return (
     <div className="app">
+      <PwaControls />
       <Header />
       <main>
         <Routes>

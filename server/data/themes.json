@@ -3,7 +3,7 @@
     "id": "theme-modern",
     "name": "Modern Minimal",
     "description": "Clean, modern design with neutral tones",
-    "isActive": true,
+    "isActive": false,
     "colors": {
       "primary": "#0f172a",
       "secondary": "#3b82f6",
@@ -90,7 +90,7 @@
     "id": "theme-ocean",
     "name": "Ocean Blue",
     "description": "Calming coastal blue palette",
-    "isActive": false,
+    "isActive": true,
     "colors": {
       "primary": "#0c4a6e",
       "secondary": "#0284c7",

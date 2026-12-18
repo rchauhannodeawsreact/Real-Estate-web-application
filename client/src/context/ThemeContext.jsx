@@ -26,6 +26,11 @@ export function ThemeProvider({ children }) {
     root.style.setProperty('--card-style', layout.cardStyle)
     root.style.setProperty('--button-style', layout.buttonStyle)
 
+    if (colors?.primary) {
+      const themeMeta = document.querySelector('meta[name="theme-color"]')
+      if (themeMeta) themeMeta.setAttribute('content', colors.primary)
+    }
+
     setTheme(themeData)
   }
 

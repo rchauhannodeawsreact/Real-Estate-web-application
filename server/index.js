@@ -528,11 +528,23 @@ app.get('/api/health', (req, res) => {
 const clientDist = path.join(__dirname, '..', 'client', 'dist');
 const adminDist = path.join(__dirname, '..', 'admin', 'dist');
 
-app.use('/admin', express.static(adminDist));
-app.use(express.static(clientDist));
+const staticOptions = {
+  setHeaders: (res, filePath) => {
+    if (filePath.endsWith('sw.js')) {
+      res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+    } else if (filePath.endsWith('.webmanifest')) {
+      res.setHeader('Content-Type', 'application/manifest+json; charset=utf-8');
+      res.setHeader('Cache-Control', 'no-cache');
+    }
+  }
+};
+
+app.use('/admin', express.static(adminDist, staticOptions));
+app.use(express.static(clientDist, staticOptions));
 
 // BrowserRouter needs the application shell for deep links. Never return an
 // HTML shell for an unknown API URL.
+app.get('/admin', (req, res) => res.redirect(301, '/admin/'));
 app.get('/admin/*', (req, res, next) => {
   if (req.path.startsWith('/api/')) return next();
   res.sendFile(path.join(adminDist, 'index.html'), err => err && next(err));

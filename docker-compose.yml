@@ -1,0 +1,26 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: estatehub-app
+    restart: unless-stopped
+    ports:
+      - "${PORT:-5000}:5000"
+    environment:
+      NODE_ENV: production
+      PORT: 5000
+      JWT_SECRET: ${JWT_SECRET:-change-this-secret-in-production}
+      DATA_DIR: /app/server/data
+      PARTNER_HOUSING_FEED_URL: ${PARTNER_HOUSING_FEED_URL:-}
+      PARTNER_99ACRES_FEED_URL: ${PARTNER_99ACRES_FEED_URL:-}
+      PARTNER_MAGICBRICKS_FEED_URL: ${PARTNER_MAGICBRICKS_FEED_URL:-}
+      PARTNER_NOBROKER_FEED_URL: ${PARTNER_NOBROKER_FEED_URL:-}
+      PARTNER_SQUAREYARDS_FEED_URL: ${PARTNER_SQUAREYARDS_FEED_URL:-}
+    volumes:
+      - estatehub_data:/app/server/data
+      - estatehub_uploads:/app/server/uploads
+
+volumes:
+  estatehub_data:
+  estatehub_uploads:

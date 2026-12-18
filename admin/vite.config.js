@@ -1,8 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { pwaPrecachePlugin } from '../scripts/vite-pwa-plugin.mjs'
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), pwaPrecachePlugin()],
   // The production admin bundle is mounted by Express at /admin.
   base: '/admin/',
   server: {
